@@ -17,7 +17,7 @@ public class RBloomFilterConfiguration {
     @Bean
     public RBloomFilter<String> userRegisterCachePenetrationBloomFilter(RedissonClient redissonClient) {
         RBloomFilter<String> cachePenetrationBloomFilter = redissonClient.getBloomFilter("userRegisterCachePenetrationBloomFilter");
-        cachePenetrationBloomFilter.tryInit(10000, 0.01);
+        cachePenetrationBloomFilter.tryInit(1000000, 0.01);
         return cachePenetrationBloomFilter;
     }
 }
