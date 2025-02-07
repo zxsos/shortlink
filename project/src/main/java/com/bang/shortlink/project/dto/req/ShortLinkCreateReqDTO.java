@@ -12,6 +12,10 @@ import java.util.Date;
 public class ShortLinkCreateReqDTO {
 
     /**
+     * 协议
+     */
+    private String domainProtocol;
+    /**
      * 域名
      */
     private String domain;
@@ -21,12 +25,10 @@ public class ShortLinkCreateReqDTO {
      */
     private String originUrl;
 
-
     /**
      * 分组标识
      */
     private String gid;
-
 
     /**
      * 创建类型 0：接口创建 1：控制台创建
